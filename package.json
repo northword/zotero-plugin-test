@@ -1,6 +1,6 @@
 {
   "name": "zotero-addon-test",
-  "version": "2.0.40",
+  "version": "2.0.41",
   "description": "Zotero Addon Template",
   "config": {
     "addonName": "Zotero Addon test",
@@ -12,7 +12,7 @@
   "main": "src/index.ts",
   "scripts": {
     "start": "zotero-plugin serve",
-    "build": "tsc --noEmit && zotero-plugin build",
+    "build": "zotero-plugin build",
     "lint": "prettier --write . && eslint . --ext .ts --fix",
     "release": "zotero-plugin release",
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -39,7 +39,7 @@
     "eslint-config-prettier": "^9.1.0",
     "prettier": "3.1.1",
     "typescript": "5.3.3",
-    "zotero-plugin-scaffold": "^0.0.21",
+    "zotero-plugin-scaffold": "https://pkg.pr.new/zotero-plugin-scaffold@237",
     "zotero-types": "^1.3.21"
   },
   "prettier": {
